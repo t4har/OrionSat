@@ -1,0 +1,7 @@
+{
+  "name": "ecube_core",
+  "version": "1.1.0",
+  "description": "E-Cube sensor drivers, decoders and telemetry formatting. No Arduino dependency, so it also builds and is unit-tested on the host (env:native).",
+  "platforms": "*",
+  "frameworks": "*"
+}

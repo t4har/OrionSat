@@ -1,0 +1,7 @@
+# build / test artifacts
+firmware/.pio/
+__pycache__/
+.pytest_cache/
+viewer/.venv/
+# per-session data written by the viewer
+viewer/recordings/
